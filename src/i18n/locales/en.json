@@ -1,0 +1,92 @@
+{
+  "common": {
+    "cancel": "Cancel",
+    "done": "Done",
+    "error": "Error",
+    "info": "Info",
+    "retry": "Try again",
+    "yes": "Yes"
+  },
+  "network": {
+    "unavailableTitle": "You’re offline",
+    "unavailableMessage": "Visits are saved on this phone. Sync will resume when you’re online."
+  },
+  "period": {
+    "all": "All-time visits",
+    "today": "Today’s visits",
+    "date": "By date",
+    "week": "By week",
+    "month": "By month",
+    "choose": "Filter visits",
+    "previous": "Previous period",
+    "next": "Next period",
+    "select": "Choose date",
+    "none": "No visits in this period",
+    "hint": "Try another date or change the filter."
+  },
+  "list": {
+    "filter": "Filter",
+    "filterOutcome": "Filter by outcome",
+    "filterActive": "Filtered by {{outcome}}",
+    "filterBy": "Filter by {{outcome}}",
+    "allOutcomes": "All outcomes",
+    "noMatches": "No matching visits",
+    "changeFilters": "Try another outcome or date range.",
+    "visits": "Visits",
+    "synced": "Synced",
+    "pending": "Pending",
+    "syncing": "Syncing…",
+    "failed": "Failed",
+    "empty": "No visits yet",
+    "hint": "Log your first stop of the day.\nVisits save here, even offline.",
+    "readError": "Couldn’t read your saved visits.",
+    "log": "+  Log visit"
+  },
+  "settings": {
+    "title": "Settings",
+    "dark": "Dark mode",
+    "language": "Language",
+    "en": "English",
+    "hi": "हिन्दी"
+  },
+  "sync": {
+    "title": "Sync settings",
+    "online": "Online",
+    "offline": "Offline",
+    "fail": "Fail next upload",
+    "failure": "The next upload will fail once, then retry automatically.",
+    "retry": "Retry now",
+    "pending": "{{count}} pending across all days",
+    "retryVisit": "Retry sync for {{shop}}",
+    "retryAll": "Retry all",
+    "local": "Saved locally",
+    "error": "Visit saved. Could not update sync status. Check storage and retry."
+  },
+  "form": {
+    "title": "Log visit",
+    "shop": "Shop name",
+    "enter": "Enter shop name",
+    "outcome": "Outcome",
+    "select": "Select an outcome",
+    "note": "Note (optional)",
+    "placeholder": "What happened?",
+    "save": "Save visit",
+    "failed": "Visit not saved",
+    "storage": "Check available storage and try again.",
+    "discardTitle": "Discard this visit?",
+    "discardHint": "Your unsaved changes will be lost.",
+    "discard": "Discard",
+    "keep": "Keep editing"
+  },
+  "outcomes": {
+    "order": "Order placed",
+    "follow": "Follow up",
+    "none": "No order",
+    "closed": "Shop closed"
+  },
+  "validation": {
+    "required": "{{field}} is required",
+    "maxLength": "{{field}} must be at most {{max}} characters",
+    "selectOption": "Please select an option for {{field}}"
+  }
+}
