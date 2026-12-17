@@ -4,6 +4,16 @@ Log a shop visit in the field, even without signal. The home list opens on today
 
 [Watch the demo video](https://drive.google.com/file/d/1QeJte4sKyvzH0Fg9DstWEGtDPtnwo8bN/view?usp=sharing)
 
+## Screenshots
+
+| Today’s visits | Log a visit | Saved offline |
+| :---: | :---: | :---: |
+| ![Four synced visits](docs/screenshots/visits.png) | ![Choosing a shop visit outcome](docs/screenshots/log-visit.png) | ![An offline visit pending sync](docs/screenshots/offline.png) |
+
+| Retry a failed upload | Filter by outcome | Hindi in dark mode |
+| :---: | :---: | :---: |
+| ![Failed visit with a Retry now button](docs/screenshots/retry.png) | ![Available outcome filters](docs/screenshots/filter.png) | ![All-time visits in Hindi](docs/screenshots/hindi-dark.png) |
+
 ## Run
 
 Use Node 22.11+ and Yarn Classic. The default Axios mock runs on the device. No account, credentials, environment file or server is needed.
